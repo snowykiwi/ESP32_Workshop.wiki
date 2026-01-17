@@ -1,4 +1,4 @@
-This wiki is modified from a workshop originally created by Centro de Estudios Avanzados en Zonas Áridas (CEAZA) [Adrian Gallardo and Cristian Orrego].
+_This wiki is modified from a workshop originally created by Centro de Estudios Avanzados en Zonas Áridas (CEAZA) [Adrian Gallardo and Cristian Orrego]._
 
 Have you ever pondered the feasibility of crafting a brand-new automated electronic device from scratch? Picture a device adept at executing both singular and repetitive tasks, such as conducting precise, long-term measurements.
 
@@ -693,15 +693,15 @@ To post your data on Thinkspeak you must sign up and create a new channel. Then 
 
 When you have programmed your device, you should configure the wifi network. For that you must first turn on your device and if it didn't find a network that fit with any available networks, then it will automatically start a wifi web server where you can connect by any wifi device.
 
-<img width="1080" height="2312" alt="image" src="https://github.com/user-attachments/assets/a37af7f5-86cb-4963-b9fb-6c8f34913a15" />
+<img width="270" height="578" alt="image" src="https://github.com/user-attachments/assets/a37af7f5-86cb-4963-b9fb-6c8f34913a15" />
 
 If your device does not automatically recognise the sign in portal, you can go to a web navigator and then to address 192.168.4.1. Then, click on "Configure WiFi".
 
-<img width="1080" height="2312" alt="image" src="https://github.com/user-attachments/assets/773a68c3-0116-4ae4-b70d-3dabac0f68a8" />
+<img width="270" height="578" alt="image" src="https://github.com/user-attachments/assets/773a68c3-0116-4ae4-b70d-3dabac0f68a8" />
 
 Then, you select the 2.4GHz WiFi network to connect, add the password and then, click on "Save" and your device will try to connect to configured network. If there is a problem during the connection, it will start the captive web portal for a new configuration again. 
 
-<img width="1080" height="2312" alt="image" src="https://github.com/user-attachments/assets/560a521a-23ec-4d91-b4b5-b6950345ffa5" />
+<img width="270" height="578" alt="image" src="https://github.com/user-attachments/assets/560a521a-23ec-4d91-b4b5-b6950345ffa5" />
 
 If it's connected successfully, the configuration will be automatically stored and every time the device is turned on, it will try to connect to the configured network.
 
